@@ -1,0 +1,37 @@
+{
+  "env": {
+    "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1"
+  },
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
+  "permissions": {
+    "allow": [
+      "Read",
+      "Glob",
+      "Grep",
+      "Bash(git status*)",
+      "Bash(git log*)",
+      "Bash(git diff*)",
+      "Bash(git branch*)",
+      "mcp__claude_ai_Linear__list_teams",
+      "mcp__claude_ai_Linear__get_issue",
+      "mcp__claude_ai_Linear__save_issue",
+      "mcp__claude_ai_Linear__list_issue_statuses",
+      "mcp__claude_ai_Linear__get_project",
+      "mcp__claude_ai_Linear__list_issues",
+      "mcp__claude_ai_Linear__save_comment",
+      "mcp__claude_ai_Linear__list_issue_labels",
+      "mcp__claude_ai_Linear__create_issue_label",
+      "mcp__claude_ai_Linear__search_documentation",
+      "mcp__claude_ai_Linear__get_team",
+      "mcp__claude_ai_Linear__get_attachment",
+      "mcp__claude_ai_Linear__get_document",
+      "mcp__claude_ai_Linear__extract_images",
+      "mcp__claude_ai_Linear__list_comments",
+      "mcp__claude_ai_Linear__list_project_labels"
+    ]
+  },
+  "disabledMcpjsonServers": ["claude_ai_Gmail", "claude_ai_Google_Calendar"]
+}

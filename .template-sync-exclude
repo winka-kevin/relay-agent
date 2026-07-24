@@ -1,0 +1,4 @@
+# Files seeded once from the template at clone, then owned per-project. Never re-synced.
+# Substance lives in .claude/rules/ (synced) and is indexed in file-paths.md (synced).
+CLAUDE.md
+README.md
